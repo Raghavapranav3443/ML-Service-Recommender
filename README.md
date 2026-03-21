@@ -21,6 +21,8 @@ This project simulates a **real-world service marketplace recommendation engine*
 
 Unlike traditional systems, this solution uses **similarity-based ranking** instead of black-box predictions, ensuring transparency and control.
 
+(Screenshots Available at the end of Project Report)
+
 ---
 
 ## 🧠 Core Capabilities
